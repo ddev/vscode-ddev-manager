@@ -71,7 +71,7 @@
     "copy-webpack-plugin": "^11.0.0",
     "enhanced-resolve": "5.18.3",
     "eslint": "^8.57.1",
-    "fallow": "2.86.0",
+    "fallow": "3.34.0",
     "glob": "^10.4.5",
     "mocha": "^10.8.2",
     "patch-package": "^8.0.0",
